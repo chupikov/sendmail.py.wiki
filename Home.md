@@ -13,7 +13,7 @@ Successfullty tested in the following OS:
 
 ## Features
 
-Application provides two applications:
+Application provides two scripts:
 
 1. **sendmail.py** - reads email messages from standard input and then process it according to your settings using one of available processors:
   1. **FilesystemProcessor** - saves messages to files in the specified directory.
